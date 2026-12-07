@@ -1,3 +1,10 @@
+v0.6.3
+- Fixed 110 and 108
+- More testing of Temporal Storage on servers would be appreciated, or a validation it works would also be helpful.
+- New Config option for enabling the Metal Press 1 ingot to a metal plate buff.
+  - option is False by default and must be set to true. Server controls this, clients can't override.
+  - For the option to show up, update the mod, run the game/server once, and the config should be updated, restart if you change the option to true.
+
 v0.6.2
 - Jay Completed the LV Machine Shape Overhaul! Be sure to re-wire all your LV machines as the wire nodes changed locations!!
 - New Multiblock Machine: Temporal Forge, used for crafting Temporal Steel and Temporal Gears
