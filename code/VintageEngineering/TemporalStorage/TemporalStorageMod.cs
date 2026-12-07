@@ -195,7 +195,7 @@ namespace VintageEngineering.TemporalStorage
             if (_sapi != null)
             {
                 TemporalInventoryUpdate tankupdate = new TemporalInventoryUpdate(_temporalData._tankStorages[freq], freq, false);
-                _serverChannel.SendPacket<TemporalInventoryUpdate>(tankupdate, _sapi.World.AllOnlinePlayers as IServerPlayer[]);
+                _serverChannel.BroadcastPacket<TemporalInventoryUpdate>(tankupdate, null);
             }
             if (_capi == null) return;
 
