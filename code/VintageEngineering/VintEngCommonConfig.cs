@@ -37,6 +37,8 @@ namespace VintageEngineering
         /// </summary>
         public bool OilWaterInteraction { get; set; } = true;
 
+        public bool PlateRecipeBuff { get; set; } = false;
+
         public VintEngCommonConfig()
         {
         }
@@ -50,6 +52,7 @@ namespace VintageEngineering
             DoPowerTick = oldConfig.DoPowerTick;
             DoPipeTick = oldConfig.DoPipeTick;
             OilWaterInteraction = oldConfig.OilWaterInteraction;
+            PlateRecipeBuff = oldConfig.PlateRecipeBuff;
         }
     }
 }

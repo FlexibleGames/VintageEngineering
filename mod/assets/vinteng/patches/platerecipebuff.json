@@ -1,0 +1,18 @@
+[
+    {
+        "file": "vinteng:recipes/vemetalpress/metal-plates.json",
+        "op": "replace",
+        "path": "/0/ingredients/0/quantity",
+        "value": 1,
+        "condition": { "when": "VintEng_PlateRecipeBuff", "isValue": "true" },
+        "side": "server"
+    },
+    {
+        "file": "vinteng:recipes/vemetalpress/metal-plates.json",
+        "op": "replace",
+        "path": "/1/ingredients/0/quantity",
+        "value": 1,
+        "condition": { "when": "VintEng_PlateRecipeBuff", "isValue": "true" },
+        "side": "server"
+    }
+]
