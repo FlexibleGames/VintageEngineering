@@ -277,8 +277,7 @@ namespace VintageEngineering.Transport.API
         /// <param name="selection">BlockSelection data</param>
         /// <returns>True if handled without issue.</returns>
         public virtual bool OnPlayerRightClick(IWorldAccessor world, IPlayer player, BlockSelection selection)
-        {
-            if (world.Api.Side == EnumAppSide.Client) return true;
+        {            
             int faceindex = selection.SelectionBoxIndex;
             if (faceindex == 6)
             {
